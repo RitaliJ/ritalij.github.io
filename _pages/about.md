@@ -7,7 +7,7 @@ subtitle: >
 
 profile:
   align: right
-  image: rjain20261120.jpg
+  image: rjain20261120.JPG
   image_circular: false
   more_info: >
     <p>rjain@caltech.edu</p>
