@@ -33,7 +33,7 @@ In Professor Erik Winfree’s DNA and Algorithms Lab, I have explored them throu
 
 I am now interested in bringing that perspective to computing hardware. The behavior of an AI workload depends not only on its algorithm, but also on how data moves through memory, how operations are mapped onto hardware, and how faults or information leakage arise from those choices. Through CUDA and embedded-systems projects, I have begun exploring this interface between mathematical models and implementation. I hope to develop methods for understanding and designing computational systems that are efficient, robust, and secure.
 
-Outside of research, I enjoy playing tennis and photography. A subset of my photography collection is available on Instagram at [@randomwalksinbiology](https://www.instagram.com/randomwalksinbiology/).
+Outside of research, I enjoy playing tennis and photography. A subset of my photography collection is available on Instagram at [@random._.walks_](https://www.instagram.com/random._.walks_/).
 
 <!-- I am a rising fourth year undergraduate at the California Institute of Technology, studying Electrical Engineering with a specialization in Intelligent Systems.
 My broad academic interests lie in exploring the behavior and dynamics of complex systems. I'm interested in understanding how a simple set of rules or a group of properties can give rise to fascinating emergent phenomena — from molecular and neural systems to machine learning paradigms to economic and financial systems.
